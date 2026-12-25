@@ -1,0 +1,23 @@
+Ref,Part,In schematic,Buy,Notes
+U9,ESP32-C3 SuperMini,1,1,Desolder the red power LED if the clock runs from batteries
+PS1,"2x18650 UPS module, 5 V output, USB-C input (LX-2BUPS type)",1,1,Check the output with a multimeter before connecting
+BT1-BT2,18650 Li-ion cell,2,2,"Same type, same charge level"
+SW4,Slide switch SS12D00 or similar,1,1,Between UPS+ and the +5V rail
+,5 V USB power supply and USB-C cable,1,1,"2 A minimum, 3 A recommended"
+U1-U4,74HC595N DIP-16,4,5,
+U5-U8,ULN2803A DIP-18,4,5,
+,DIP-16 socket,4,4,Optional
+,DIP-18 socket,4,4,Optional
+,DS3231 RTC module with battery holder,1,1,ZS-042 boards charge the coin cell: use LIR2032 or remove the charging diode and resistor
+,CR2032 or LIR2032 battery,1,1,For the DS3231
+L1-L29,"COB LED strip 3 V, 2700 K, 29 mm",29,32,28 segments and 1 colon
+SW1-SW3,Tactile button 6x6 mm,3,4,"MODE, UP, DOWN"
+,LDR GL5528,1,2,
+R1-R29,Resistor 22-27 ohm 0.25 W,29,35,"One per strip, value picked with a multimeter"
+R31,Resistor 12 k,1,2,Mains sense divider
+R32,Resistor 22 k,1,2,Mains sense divider
+R33,Resistor 10 k,1,2,LDR divider
+R35,Resistor 10 k,1,2,OE pull-up to 3V3
+,Resistor 100 k,3,4,"Optional pull-ups from GPIO0, GPIO1, GPIO3 to 3V3 for deep sleep wake-up"
+C1,Capacitor 470 uF 16 V electrolytic,1,5,Next to the strips
+C2-C5,Capacitor 100 nF 50 V ceramic,4,10,"One per 74HC595, between pins 16 and 8"
